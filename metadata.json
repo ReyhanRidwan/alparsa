@@ -1,0 +1,6 @@
+{
+  "name": "Alparsa Cipta Karya",
+  "description": "Aplikasi jasa konstruksi profesional, kokoh, presisi, dan dibangun untuk generasi. Melayani bangun baru, renovasi, arsitektur, dan interior di Bekasi dan sekitarnya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
